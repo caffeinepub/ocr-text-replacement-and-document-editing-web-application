@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that wraps the app with ThemeProvider and QueryClientProvider, includes Header, MainContent, Footer, and Toaster for notifications.",
+  "frontend/src/components/Header.tsx": "Application header with branding (OCR Text Editor logo and title) and theme toggle button for light/dark mode switching.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright notice with heart icon and link to caffeine.ai.",
+  "frontend/src/components/MainContent.tsx": "Main content orchestrator managing the three-step workflow (upload, OCR, replace) with state management for uploaded files and OCR data.",
+  "frontend/src/components/FileUploadSection.tsx": "File upload interface with drag-and-drop functionality, file validation for PDF/JPG formats, and visual feedback for supported file types.",
+  "frontend/src/components/OcrResultsSection.tsx": "OCR processing section that simulates text extraction from uploaded files with progress tracking and automatically proceeds to the editor after extraction completes.",
+  "frontend/src/components/TextReplacementSection.tsx": "Comprehensive document editing interface with tabbed layout for manual rich-text editing and find/replace functionality, plus dual download options for PDF and Word (DOCX) formats using HTML-to-DOCX conversion without external libraries.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including file upload, OCR processing, text replacement, document version management with proper cache invalidation and type casting for ExternalBlob.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring purple/violet theme for light and dark modes, plus custom styling for the Quill rich text editor to match the application theme.",
+  "frontend/src/components/RichTextEditor.tsx": "Rich text editor component using react-quill-new with formatting toolbar supporting bold, italic, underline, headers, lists, alignment, and colors for manual document editing."
+}

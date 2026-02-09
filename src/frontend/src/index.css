@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        --background: 0.99 0 0;
+        --foreground: 0.15 0 0;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0 0;
+        --primary: 0.55 0.20 260;
+        --primary-foreground: 0.99 0 0;
+        --secondary: 0.96 0.01 260;
+        --secondary-foreground: 0.20 0 0;
+        --muted: 0.96 0.01 260;
+        --muted-foreground: 0.50 0.02 260;
+        --accent: 0.70 0.18 280;
+        --accent-foreground: 0.99 0 0;
+        --destructive: 0.58 0.24 27;
+        --destructive-foreground: 0.99 0 0;
+        --border: 0.92 0.01 260;
+        --input: 0.92 0.01 260;
+        --ring: 0.55 0.20 260;
+        --chart-1: 0.65 0.22 260;
+        --chart-2: 0.60 0.18 280;
+        --chart-3: 0.70 0.15 240;
+        --chart-4: 0.55 0.20 300;
+        --chart-5: 0.75 0.12 220;
+        --sidebar: 0.99 0 0;
+        --sidebar-foreground: 0.15 0 0;
+        --sidebar-primary: 0.55 0.20 260;
+        --sidebar-primary-foreground: 0.99 0 0;
+        --sidebar-accent: 0.96 0.01 260;
+        --sidebar-accent-foreground: 0.20 0 0;
+        --sidebar-border: 0.92 0.01 260;
+        --sidebar-ring: 0.70 0.18 260;
+    }
+
+    .dark {
+        --background: 0.12 0.01 260;
+        --foreground: 0.98 0.01 260;
+        --card: 0.18 0.02 260;
+        --card-foreground: 0.98 0.01 260;
+        --popover: 0.15 0.02 260;
+        --popover-foreground: 0.98 0.01 260;
+        --primary: 0.70 0.18 260;
+        --primary-foreground: 0.12 0.01 260;
+        --secondary: 0.25 0.03 260;
+        --secondary-foreground: 0.98 0.01 260;
+        --muted: 0.25 0.03 260;
+        --muted-foreground: 0.65 0.05 260;
+        --accent: 0.35 0.08 280;
+        --accent-foreground: 0.98 0.01 260;
+        --destructive: 0.65 0.22 27;
+        --destructive-foreground: 0.12 0.01 260;
+        --border: 0.25 0.03 260;
+        --input: 0.25 0.03 260;
+        --ring: 0.60 0.15 260;
+        --chart-1: 0.65 0.22 260;
+        --chart-2: 0.60 0.18 280;
+        --chart-3: 0.70 0.15 240;
+        --chart-4: 0.55 0.20 300;
+        --chart-5: 0.75 0.12 220;
+        --sidebar: 0.15 0.02 260;
+        --sidebar-foreground: 0.98 0.01 260;
+        --sidebar-primary: 0.70 0.18 260;
+        --sidebar-primary-foreground: 0.12 0.01 260;
+        --sidebar-accent: 0.25 0.03 260;
+        --sidebar-accent-foreground: 0.98 0.01 260;
+        --sidebar-border: 0.25 0.03 260;
+        --sidebar-ring: 0.60 0.15 260;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+/* Rich Text Editor Styles */
+.rich-text-editor-wrapper .quill {
+  @apply rounded-lg border border-border bg-background;
+}
+
+.rich-text-editor-wrapper .ql-toolbar {
+  @apply rounded-t-lg border-b border-border bg-muted/30;
+}
+
+.rich-text-editor-wrapper .ql-container {
+  @apply rounded-b-lg;
+}
+
+.rich-text-editor-wrapper .ql-editor {
+  @apply min-h-[400px] text-foreground;
+}
+
+.rich-text-editor-wrapper .ql-editor.ql-blank::before {
+  @apply text-muted-foreground;
+}
+
+.rich-text-editor-wrapper .ql-stroke {
+  @apply stroke-foreground;
+}
+
+.rich-text-editor-wrapper .ql-fill {
+  @apply fill-foreground;
+}
+
+.rich-text-editor-wrapper .ql-picker-label {
+  @apply text-foreground;
+}
+
+.rich-text-editor-wrapper .ql-picker-options {
+  @apply bg-popover text-popover-foreground;
+}
+
+.rich-text-editor-wrapper .ql-toolbar button:hover,
+.rich-text-editor-wrapper .ql-toolbar button:focus,
+.rich-text-editor-wrapper .ql-toolbar button.ql-active {
+  @apply text-primary;
+}
+
+.rich-text-editor-wrapper .ql-toolbar button:hover .ql-stroke,
+.rich-text-editor-wrapper .ql-toolbar button:focus .ql-stroke,
+.rich-text-editor-wrapper .ql-toolbar button.ql-active .ql-stroke {
+  @apply stroke-primary;
+}
+
+.rich-text-editor-wrapper .ql-toolbar button:hover .ql-fill,
+.rich-text-editor-wrapper .ql-toolbar button:focus .ql-fill,
+.rich-text-editor-wrapper .ql-toolbar button.ql-active .ql-fill {
+  @apply fill-primary;
+}
